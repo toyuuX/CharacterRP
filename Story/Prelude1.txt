@@ -1,0 +1,37 @@
+// STORY FILE. One line = one dialogue line:  Speaker: text
+// IdU, Action and Note are narration (no name tag). {name} = the player's name.
+// Commands: @part Name | @bg File.jpg | @show Folder/file.png [left|right] | @music File.opus (or stop) | @hide | @shake | @name | @end
+// Choices:  @choice  then one line per option:  > Option text | Speaker: reply
+
+@part Intro
+@bg MainMenu1.jpg
+@music PersonaChill1.opus
+Note: Hello User, this game is coded with the assistance of AI, however the stories and dialogue are 100% human written.
+Note: Some images are taken from Doki Doki Literature Club™, along with characters from several other games. Several backgrounds were found on Google or are AI-generated.
+Note: I do hope you enjoy it and have a pleasant time. - Yuki
+
+@part Neighborhood
+@bg Neighborhood1.jpg
+IdU: Today is my first day at the new school I was just accepted into.
+IdU: I woke up extra early so I wouldn't be late on my first day. I wouldn't want to make a bad first impression.
+
+@part SchoolGate
+@bg SchoolFront1.jpg
+Action: I arrive at the gate 12 minutes early. Many students are arriving and entering as well.
+Action: Suddenly, a girl walks into me!
+@shake
+@show Lindverne/lindvernebasic.png right
+???: I am SO sorry, are you okay?
+@choice
+> Yes, no worries | ???: Okay, good! Please forgive me!
+> No | ???: Again, so so sorry! I wasn't focused.
+> Watch where you're going, tsk! | ???: Yes, yes, will do! Please forgive me!
+
+@part Introductions
+???: Anyway, I haven't seen you around here. You must be new! Nice to meet you, I'm Lindverne!
+Lindverne: And what's your name?
+@name
+{name}: I'm {name}. Nice to meet you too!
+Lindverne: Such a cute name! We'll see each other around, bye!
+@hide
+@end
