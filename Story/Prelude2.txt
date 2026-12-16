@@ -66,12 +66,12 @@ Lindverne: You did?! I'm so obsessed with it, my walls are full of posters!
 {name}: You sure sound passionate.
 Lindverne: Because I am! It's the best franchise ever! The main character is so well written...
 Lindverne: And the villains... oh my god, yes, the villains are so badass...
-Action: I keep listening to Lindverne's fangirl moment.
-Action: Before I know it, the class is over.
+Action: I keep listening to Lindverne's fangirl moment. It's almost like the rest of the class doesn't exist anymore...
+Action: Yet before I know it, the class is over.
 @endcg
 Lindverne: Oops, I'm sorry, I lost myself in talking...
 {name}: It's okay! I didn't mind.
-Lindverne: Okay, good then! See ya around, {name}!
+Lindverne: O-okay, good then! See ya around, {name}~!
 @label lout
 @hide
 Action: Lindverne leaves.
