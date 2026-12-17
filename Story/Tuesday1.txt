@@ -1,0 +1,54 @@
+// ===== TUESDAY =====
+// New commands used here:
+//   @chatter Text   = a speech bubble pops up at a random spot, tap to continue   |  @chatter off = clears them
+//   @stopsfx        = cuts any sound effect that is still playing
+//   @card Afternoon = full-screen card with the same animation as a new day
+@part Tuesday
+// --- MORNING ---
+@music PersonaChill1.opus
+@sfx Subway1.wav
+@bg SubwayDay.jpg
+IdU: This train was 5 minutes late, I hope I'll still make it in time
+IdU: I notice a familiar face sitting across from me
+@show Vodyanitsa/Vodya1.png left
+Vodyanitsa: Stop staring, got a problem?
+{name}: N-no
+@hide
+
+@chatter Pop star Alina breaks multiple records on her world tour
+@chatter Today's weather will be around 16°C
+@chatter off
+
+IdU: I leave the train and arrive on time
+@stopsfx
+@bg Room1.jpg
+IdU: The class begins punctually
+
+// ----- Daily quiz (correct answer is never marked) -----
+@choice History | Two people are responsible for July and August having 31 days. Do you know who those people are?
+>Aphrodite and Mars. | @goto t1a
+>Julius and Augustus. | @goto t1b
+>Mario and Luigi | @goto t1c
+@label t1a
+@point Quiz 0
+Teacher: No, pay more attention!
+@goto t1end
+@label t1b
+@point Quiz 1
+@sfx success1.wav
+Teacher: Correct! Well done
+@show Vodyanitsa/Vodya1.png left
+Vodyanitsa: So smart, wow~
+@hide
+@goto t1end
+@label t1c
+@point Quiz 0
+Teacher: Do not even joke lad
+@label t1end
+
+// --- AFTERNOON ---
+@card Afternoon
+@bg School bird.jpg
+@music WantToBeClose.opus
+@hub
+@end
