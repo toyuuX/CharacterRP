@@ -43,6 +43,7 @@ Vodyanitsa: So smart, wow~
 @goto t1end
 @label t1c
 @point Quiz 0
+@flag quiz_joke
 Teacher: Do not even joke, lad.
 @label t1end
 
