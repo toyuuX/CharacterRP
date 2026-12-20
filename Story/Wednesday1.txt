@@ -1,0 +1,51 @@
+@part Wednesday1
+@bg SubwayDay.jpg
+@music PersonaChill1.opus
+@sfx Subway1.wav loop
+@day Wednesday
+@card MORNING
+
+IdU: As I sit in the train I remember my dream I had
+IdU: I dreamed about a weird talking cat who kept saying how scary it is how good it was
+@tb Morgana/Morgana1.png
+@tb Morgana/Morgana2.png
+{name}: Wait what?
+@chatter Guy who fell in love with squirrel experiments with other animals...
+@chatter Eminem says N-word!
+@chatter off
+IdU: I leave the train and arrive on time
+
+@stopsfx
+@bg Room1.jpg
+IdU: The class begins punctually
+
+@choice Quiz: Music | Who is the most known unknown band in the world?
+>SDP | @goto wed_quiz_a
+>Bring Me The Horizon | @goto wed_quiz_b
+>Luigi and Mario | @goto wed_quiz_c
+
+@label wed_quiz_a
+@point Quiz 1
+Teacher: Correct! They indeed are legends.
+Ye Shungguang: Ooo, I love that band!
+@goto wed_quiz_end
+
+@label wed_quiz_b
+@point Quiz 0
+Teacher: No, their style is definitely not for everyone to be most known.
+@goto wed_quiz_end
+
+@label wed_quiz_c
+@point Quiz 0
+@if quiz_joke wed_quiz_c_again
+Teacher: Those are plumbers, not musicians.
+@flag quiz_joke
+@goto wed_quiz_end
+@label wed_quiz_c_again
+Teacher: You can't say that everytime, {name}!
+
+@label wed_quiz_end
+@card AFTERNOON
+@bg School bird.jpg
+@music WantToBeClose.opus
+@hub locked
