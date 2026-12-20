@@ -1,4 +1,4 @@
-@part Wednesday1
+@part Wednesday
 @bg SubwayDay.jpg
 @music PersonaChill1.opus
 @sfx Subway1.wav loop
