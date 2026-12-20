@@ -52,4 +52,3 @@ Teacher: Do not even joke, lad.
 @bg School bird.jpg
 @music WantToBeClose.opus
 @hub
-@end
