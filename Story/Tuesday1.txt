@@ -8,6 +8,7 @@
 @music PersonaChill1.opus
 @sfx Subway1.wav
 @bg SubwayDay.jpg
+@card Morning
 IdU: This train was five minutes late. I hope I'll still make it in time.
 IdU: I notice a familiar face sitting across from me.
 @show Vodyanitsa/Vodya1.png left
