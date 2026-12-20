@@ -48,4 +48,4 @@ Teacher: You can't say that everytime, {name}!
 @card AFTERNOON
 @bg School bird.jpg
 @music WantToBeClose.opus
-@hub locked
+@hub
