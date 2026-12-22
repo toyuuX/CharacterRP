@@ -42,4 +42,5 @@ Teacher: {name}, focus on the lesson!
 @card AFTERNOON
 @bg School bird.jpg
 @music WantToBeClose.opus
-@hub
+// Girls listed after "soon=" show "Trust-Event soon". Remove a name once her event is written.
+@hub soon=Vodyanitsa,Ye Shungguang
