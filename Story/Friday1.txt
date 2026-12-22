@@ -1,0 +1,59 @@
+@part Friday1
+@bg SubwayDay.jpg
+@music PersonaChill1.opus
+@sfx Subway1.wav loop
+@day Friday
+@card MORNING
+
+IdU: It's finally Friday. The train feels a little emptier than usual.
+IdU: I lean back and start dozing off when someone drops into the seat next to me.
+
+@show Lindverne/Lindverne1.png right
+Lindverne: Morning, sleepyhead! Not the time for a quick nap!
+{name}: I did not...
+Lindverne: Sure you didn't... Anyway, I finished another page of my comic last night!
+@hide
+
+@chatter Roscaelifer bans straight marriages!
+@chatter Strange reports of a talking cat near the park again!
+@chatter off
+
+IdU: I leave the train with Lindverne still talking about her comic.
+
+@stopsfx
+@bg Room1.jpg
+IdU: The first class of the day begins.
+
+// ----- Daily quiz -----
+@choice Science | Which planet has the most moons?
+>Jupiter. | @goto fri_quiz_a
+>Saturn. | @goto fri_quiz_b
+>The Moon itself. | @goto fri_quiz_c
+
+@label fri_quiz_a
+@point Quiz 0
+Teacher: Close, but not quite. Pay attention to the latest discoveries!
+@goto fri_quiz_end
+
+@label fri_quiz_b
+@point Quiz 1
+@sfx success1.wav
+Teacher: Correct! Saturn currently holds the record.
+@show Vodyanitsa/Vodya1.png left
+Vodyanitsa: Hmph. Lucky guess...
+@hide
+@goto fri_quiz_end
+
+@label fri_quiz_c
+@point Quiz 0
+Teacher: ...Are you fucking stupid, {name}?
+@goto fri_quiz_end
+
+@label fri_quiz_end
+IdU: The rest of the morning passes in a blur of notes and Lindverne whispering about her comic.
+
+@card AFTERNOON
+@bg School bird.jpg
+@music WantToBeClose.opus
+// Girls listed after "soon=" show "Trust-Event soon". Remove a name once her event is written.
+@hub soon=Vodyanitsa,Ye Shungguang
