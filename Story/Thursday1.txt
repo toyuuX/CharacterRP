@@ -1,0 +1,45 @@
+@part Thursday1
+@bg SubwayDay.jpg
+@music PersonaChill1.opus
+@sfx Subway1.wav loop
+@day Thursday
+@card MORNING
+
+IdU: Today, my first two classes were cancelled, so I'm on my way a bit later than usual.
+IdU: My phone buzzes.
+
+// phone chat: @phone Name opens it, @msg is a message ("me" = the player), @phone off closes it
+@phone Lindverne
+@msg Lindverne: {name}, where are you?! Are you sick?
+@choice
+>Why? | @goto thu_why
+>How did you get my number? | @goto thu_number
+
+@label thu_why
+@msg Lindverne: Uhm...
+@msg Lindverne: I simply need someone to talk to.
+@goto thu_chat_end
+
+@label thu_number
+@msg Lindverne: Took a quick look at your phone on Tuesday~
+@msg Lindverne: Pls don't be mad!
+
+@label thu_chat_end
+@msg me: Anyway, I'm on my way, don't worry.
+@phone off
+
+@chatter GTA 7 delayed!
+@chatter Yuki in deep need of cuddles from Aria!
+@chatter off
+IdU: I leave the train and arrive at school, followed by a hug attack from Lindverne.
+
+@stopsfx
+@bg Room1.jpg
+IdU: The second class begins.
+IdU: With Lindverne rambling about her newest comic, I can't focus in class.
+Teacher: {name}, focus on the lesson!
+
+@card AFTERNOON
+@bg School bird.jpg
+@music WantToBeClose.opus
+@hub
