@@ -8,7 +8,7 @@
 IdU: It's finally Friday. The train feels a little emptier than usual.
 IdU: I lean back and start dozing off when someone drops into the seat next to me.
 
-@show Lindverne/Lindvernebasic.png right
+@show Lindverne/lindvernebasic.png right
 Lindverne: Morning, sleepyhead! Not the time for a quick nap!
 {name}: I did not...
 Lindverne: Sure you didn't... Anyway, I finished another page of my comic last night!
