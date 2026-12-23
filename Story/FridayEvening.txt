@@ -34,11 +34,13 @@ IdU: I guess I'll have to spend tomorrow alone.
 @msg Lindverne: {name}!!!
 @msg Lindverne: Wanna hang out tmrw?
 @msg me: Do you have anything in mind?
-@msg Lindverne: There's this super nice restaurant I've been wanting to try!
-@msg Lindverne: And afterwards, we could go to my place and read comics and shit.
-@msg me: Wouldn't it be awkward because of your parents?
-@msg Lindverne: They're away with my sisters the whole weekend.
-@msg Lindverne: So no problem!
+@msg Lindverne: You could come over to my place!
+@msg Lindverne: Again, my sisters are out of house
+@msg Lindverne: I could cook something nice for us
+@msg me: You can cook??
+@msg Lindverne: Yep and afterwards, we could read comics and shit
+@msg me: Are you really sure?
+@msg Lindverne: Yes! I'm the one inviting you so ofc!
 @msg Lindverne: Do we have a date? I MEAN... a plan?
 @choice
 >Yes|@goto friday_lind_yes
