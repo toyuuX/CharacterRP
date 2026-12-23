@@ -3,7 +3,8 @@
 @part LindverneTrustEvent1
 @label trust_Lindverne_1
 @hide
-@bg School bird.jpg
+@bg SchoolFront1.jpg
+@music ButterflyKiss.opus
 
 IdU: As I leave the school and make my way home, I suddenly feel a hand on my shoulder.
 @show Lindverne/lindvernebasic.png
