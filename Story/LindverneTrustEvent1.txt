@@ -1,0 +1,94 @@
+// ===== LINDVERNE — TRUST EVENT 1 =====
+// The hub starts this from the label trust_Lindverne_1 (event 2 would be trust_Lindverne_2)
+@part LindverneTrustEvent1
+@label trust_Lindverne_1
+@hide
+@bg School bird.jpg
+
+IdU: As I leave the school and make my way home, I suddenly feel a hand on my shoulder.
+@show Lindverne/lindvernebasic.png
+IdU: I turn around, only to see Lindverne with her sweet but devilish smile.
+Lindverne: Where do you think you're going?
+{name}: Home?
+Lindverne: No, no, no, no, no... I'm hungry, and I know a restaurant, and I want you to come with me.
+{name}: Lindverne, I-
+Lindverne: Pleaseee? Fine, I'll admit it... You're really the only friend I have who doesn't act annoyed as soon as I start rambling.
+Lindverne: You're the only person I could go with.
+IdU: But she seems so bubbly. How can I be her only friend when we only met on Monday?
+{name}: I suppose I have time.
+Lindverne: I promise it'll be worth it!
+@hide
+IdU: We head out and take a bus into the city center.
+
+// ----- Restaurant -----
+@card EVENING
+@bg Restaurant1.jpg
+IdU: We arrive at the restaurant, which has a bit of everything on the menu.
+@show Lindverne/lindvernebasic.png
+Lindverne: Follow me, I have a favorite table.
+IdU: I follow her to a table near a picture of three pandas, all varying in age and size.
+IdU: A waiter comes by...
+Waiter: Good evening, you two lovebirds. Do you wish to order?
+IdU: We both blush before Lindverne recovers and orders.
+Lindverne: We'd like to have the fish and potato jeremys, thank you.
+IdU: The waiter nods and goes back to the kitchen.
+{name}: We do look like a couple, huh?
+Lindverne: Don't mention it. What's so wrong with two people eating at a restaurant?
+{name}: You're right, he was a bit bold to assume that.
+IdU: My gaze wanders to the picture again, and Lindverne notices.
+
+// ----- Special scene -----
+@cg LindverneSpecial2.jpg
+@music P5Confession.opus
+Lindverne: The pandas, hm?
+Lindverne: This picture is why I like this seat in particular.
+{name}: Oh, you like pandas?
+Lindverne: That too, but this picture reminds me of me and my sisters.
+Lindverne: The big one would be my sister Eldreda. While she's the oldest, she's a total baby.
+Lindverne: The smallest would be my younger sister Dracaena. She's actually the most caring of us.
+Lindverne: And the medium one would obviously be me~
+{name}: That's actually really cute.
+Lindverne: They're away for the whole week, though...
+{name}: Oh, so you would've gone with them instead, probably? Am I a good replacement?
+Lindverne: No! I mean, yes, I love them, but I also want to meet new people and get to know them better.
+Lindverne: I still would've gone with you even if they were available.
+{name}: I see... Then I'm honoured to be that person.
+Lindverne: Y'know... My mother has sadly passed away, so the three of us look after ourselves.
+IdU: I notice a tear forming in her eye.
+{name}: Hey, I'm here, Lindverne.
+@bg LindverneSpecial3.jpg
+IdU: She gasps softly.
+Lindverne: Thank you, {name}.
+Lindverne: I really do like having you as my friend.
+{name}: Likewise. I'm here for you.
+{name}: If you ever need something...
+@endcg
+
+// ----- Back at the table -----
+Lindverne: It's all good now. Thank you for listening, really.
+Lindverne: Let's finish up, shall we?
+IdU: We continue to eat, talking about pandas and a recent comic she picked up.
+@hide
+IdU: After finishing, we leave the restaurant, and she starts to say goodbye.
+@show Lindverne/lindvernebasic.png
+Lindverne: Thank you for accompanying me. Have a safe trip home!
+@choice
+>Ask to walk her home|@goto lt1_walk
+>Say goodbye|@goto lt1_bye
+
+@label lt1_walk
+{name}: Do you want me to walk you home?
+Lindverne: N-no, I can- Forget it... You may come with me. Thank you.
+@hide
+IdU: I walk her home, and we part ways at her front door.
+@goto lt1_done
+
+@label lt1_bye
+{name}: Goodbye, Lindverne. Get home safe yourself!
+Lindverne: I'll see you tomorrow~
+
+@label lt1_done
+@hide
+@point Lindverne 3
+// Friday: goes to Friday Evening. Any other day: goes to the next day.
+@nextday
