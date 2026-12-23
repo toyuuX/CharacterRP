@@ -1,0 +1,54 @@
+@part FridayEvening
+@label evening_Friday
+@day Friday
+@card EVENING
+@hide
+@bg SubwayNight.jpg
+@music PersonaChill1.opus
+@sfx Subway1.wav
+
+IdU: I'm on my way back home. The sun has already set.
+IdU: Tomorrow is Saturday. I wonder what I could do...
+IdU: I pull out my phone.
+
+// Shows everyone at max friendship as contacts.
+// If nobody is at max, it jumps to friday_nobody.
+@label friday_phone
+@contacts friday_nobody
+
+// Only reached with "Put phone away" (a max friend whose message isn't written yet)
+@phone off
+@end
+
+// ---------- NOBODY AT MAX ----------
+@label friday_nobody
+IdU: Nobody's messaged me...
+IdU: I guess I'll have to spend tomorrow alone.
+@phone off
+@fin single
+
+// ---------- LINDVERNE ----------
+// The label text_Friday_<Name> gives that contact a NEW message
+@label text_Friday_Lindverne
+@phone Lindverne
+@msg Lindverne: {name}!!!
+@msg Lindverne: Wanna hang out tmrw?
+@msg me: Do you have anything in mind?
+@msg Lindverne: There's this super nice restaurant I've been wanting to try!
+@msg Lindverne: And afterwards, we could go to my place and read comics and shit.
+@msg me: Wouldn't it be awkward because of your parents?
+@msg Lindverne: They're away with my sisters the whole weekend.
+@msg Lindverne: So no problem!
+@msg Lindverne: Do we have a date? I MEAN... a plan?
+@choice
+>Yes|@goto friday_lind_yes
+>No|@goto friday_lind_no
+
+@label friday_lind_yes
+@phone off
+@day Saturday
+// Write Lindverne's Saturday scene here later
+@fin lind
+
+@label friday_lind_no
+@goto friday_phone
