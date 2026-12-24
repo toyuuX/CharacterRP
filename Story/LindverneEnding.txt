@@ -16,7 +16,7 @@ Lindverne: {name}! You actually came! Get in, get in!
 {name}: Of course I came!
 
 // ----- Kitchen -----
-@bg Kitchen1.jpg
+@bg Kitchen.jpg
 @music PersonaChill1.opus
 IdU: She leads me straight into the kitchen, and it already smells a little spicy.
 Lindverne: Sit down, I'm making spicy garlic noodles. Hope you can handle the heat.
