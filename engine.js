@@ -8,7 +8,7 @@ CHARS={"Deadpool":"Deadpool","Vodyanitsa":"Vodyanitsa","Ye Shungguang":"Ysg","Li
 FADE=1800, // music crossfade (ms)
 GIRLS=[{n:"Vodyanitsa",f:"Vodyanitsa/Vodya1.png",x:20,y:38},{n:"Lindverne",f:"Lindverne/lindvernebasic.png",x:50,y:5},{n:"Ye Shungguang",f:"Ysg/Ysg1.png",x:80,y:26}], // hub spots (% of screen)
 MENUGIRLS=[{f:"Ysg/Ysg1.png",x:56,h:88,z:2,d:.45},{f:"Vodyanitsa/Vodya1.png",x:71,h:80,z:1,d:.3},{f:"Lindverne/lindvernebasic.png",x:85,h:90,z:3,d:.15}],
-ENDINGS=[{k:"ysg",t:"Sensei Knows Best",s:"Ye Shungguang Ending",x:""},{k:"lind",t:"Your Star",s:"Lindverne Ending",x:""},{k:"vody",t:"Her Love Song",s:"Vodyanitsa Ending",x:""},{k:"single",t:"SINGLE-Player",s:"A normal lonely Saturday...",x:""}], // x = summary text shown when the ending is tapped
+ENDINGS=[{k:"ysg",t:"Sensei Knows Best",s:"Ye Shungguang Ending",x:""},{k:"lind",t:"Your Star",s:"Lindverne Ending",x:""},{k:"vody",t:"Her Love Song",s:"Vodyanitsa Ending",x:""},{k:"single",t:"SINGLE-Player",s:"A normal lonely Saturday...",You got nothing to do and the game fails to apprehend how much of a loser you are:""}], // x = summary text shown when the ending is tapped
 HUBMSG="Eh, I should probably head home for today. I'm tired.",
 TR="transform .6s cubic-bezier(.2,.9,.3,1),opacity .4s,scale .25s,filter .25s",
 SPR={main:$("#spr"),add:$("#spr2")};
