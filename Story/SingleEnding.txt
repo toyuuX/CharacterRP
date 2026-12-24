@@ -24,7 +24,7 @@ Deadpool: Woah, woah, woah!
 @bg black
 @pausesign off
 @music tartarus6.opus
-Deadpool: And now, while I tell you how fucking miserable you are, you'll get spammed with random pictures. Sound good?
+Deadpool: Now, while I tell you how fucking miserable you are, you'll get spammed with random pictures. Sound good?
 // Random pictures: a new one pops up at a random spot every 10 seconds. Format: >Picture|Comment  (no picture = just a speech bubble)
 // Pictures go in Assets/Random/
 @slides 10
@@ -33,6 +33,7 @@ Deadpool: And now, while I tell you how fucking miserable you are, you'll get sp
 >Rm3.jpg|Have some Hitler!
 >Rm4.jpg|Scared ya with that one, eh?
 >Rm5.jpg|She forgot...
+>Rm6.jpg|Does this count as CP? Fuck...
 >Rm7.jpg|Now that's... Yuki, why did YOU save this for this game?
 >Rm8.jpg|Nawww, THAT'S SO CUTEE
 >Rm9.jpg|THAT'S EVEN CUTERR
