@@ -1,0 +1,21 @@
+// ===== CREDITS =====
+// Any ending can lead here with: @goto credits
+// Each @roll line is shown on its own in the middle of the screen (tap for the next one)
+@part Credits
+@label credits
+@hide
+@bg MainMenu1.jpg
+@music FullMoonFullLife.opus
+
+@roll Credits
+@roll Thank you for playing my game.
+@roll I hope you enjoyed it.
+@roll Now that it's come to an end, how am I better than Tim Sweeney?
+@roll I used a lot of AI for this, I'm sorry.
+@roll Please let me know: are (or were) you okay with it, or not? Be honest, I don't want to make gifts you don't enjoy.
+@roll Also, any additional feedback, wishes, etc. will be valued ofc!
+@roll I love you, Aria.
+@roll You are the best person I could ever wish for, and thank you for being there for me.
+@roll Goodbye. — Yuki
+
+@mainmenu

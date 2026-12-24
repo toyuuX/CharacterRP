@@ -1,0 +1,46 @@
+// ===== ENDING 4: SINGLE-PLAYER =====
+@part SingleEnding
+@label single_saturday
+@day Saturday
+@hide
+@bg HomeUser1.jpg
+@music PersonaChill1.opus
+
+IdU: Well, that's a pretty boring Saturday, alright.
+IdU: I guess I could do Saturday stuff...
+IdU: Like stuff you would do on a Saturday.
+IdU: I don't have any homework or anything to do.
+IdU: Guess I'm gonna d
+
+// screen freezes, music cuts
+@freeze
+@popup Failed to find love for User | Okay
+@pausesign
+@wait 1200
+@show Deadpool/Deadpool1.png
+Deadpool: Woah, woah, woah!
+
+// everything goes black
+@bg black
+@pausesign off
+@music tartarus6.opus
+Deadpool: You're so fucking lonely, the game broke!
+Deadpool: Truly incredible.
+Deadpool: I came out of Secret Wars for this shit, you know?
+Deadpool: To meet a fucking loser who can't talk to digital girls?
+Deadpool: Yuki even gave you, like, points for free by basically forcing Lindverne onto you.
+Deadpool: But no! You couldn't manage to press a few simple buttons.
+Deadpool: Yuki is heartbroken, y'know?
+
+// "Close Deadpool section?" -> "Are you sure?" -> Deadpool jumps in front
+@closedp
+Deadpool: NO! Oh no no no no no no no no no no no no no no no no no, haha!
+@popup off
+Deadpool: You stay right here, {name}.
+Deadpool: You're gonna get the credits now. Fuck you!
+Deadpool: You heard me? FUCK YOU!
+Deadpool: Hamburg is SHIT!
+Deadpool: FUCK YOU!!!!!
+
+@ending single
+@goto credits
