@@ -1,0 +1,101 @@
+// ===== ENDING 2: YOUR STAR (LINDVERNE, SATURDAY HANGOUT) =====
+// Called from friday_lind_yes
+@part LindverneSaturday
+@label friday_lind_yes
+@phone off
+@day Saturday
+@hide
+@bg Neighborhood1.jpg
+@music ButterflyKiss.opus
+
+IdU: I arrive at the address Lindverne gave me.
+IdU: The house looks cozy from the outside. I ring the doorbell.
+Lindverne: Coming!
+@show Lindverne/lindvernebasic.png
+Lindverne: {name}! You actually came! Get in, get in!
+{name}: Of course I came!
+
+// ----- Kitchen -----
+@bg Kitchen1.jpg
+@music PersonaChill1.opus
+IdU: She leads me straight into the kitchen, and it already smells a little spicy.
+Lindverne: Sit down, I'm making spicy garlic noodles. Hope you can handle the heat.
+Lindverne: And don't worry, there are no bad ingredients like... broccoli.
+{name}: Broccoli?
+Action: She doesn't answer. She starts cooking and hums a song, probably the intro to something.
+IdU: A few minutes later, she plates two bowls and sets them on the table.
+Lindverne: Dig in! Let me know how they taste!
+Action: We eat. The noodles are delicious and definitely spicy.
+{name}: They're surprisingly good!
+Lindverne: See? I can cook, y'know.
+
+// ----- Living room -----
+@hide
+IdU: After we finish, she takes my hand and pulls me toward the living room.
+IdU: While she's searching for a movie, I suddenly need the toilet.
+{name}: Hey, where's the toilet?
+Lindverne: Down the hall, second door on the left.
+
+// ----- Toilet -----
+IdU: I step inside and close the door.
+IdU: A few minutes later, I return and see her already focused on the TV.
+
+// ----- Movie & confessions (special background) -----
+@bg LindverneEnding.jpg
+Lindverne: There you are! I already started something.
+Lindverne: It's an adaptation of the Starlight Knight comics!
+{name}: Of course.
+@music P5Confession.opus
+Action: We settle on the couch, Lindverne with nachos in her hands.
+IdU: Halfway through the movie, I notice Lindverne keeps glancing at me instead of the screen.
+{name}: You're not watching...
+Lindverne: I am! Just... also watching you.
+IdU: The atmosphere gets quiet.
+Lindverne: ...{name}.
+{name}: Yeah?
+Lindverne: Thank you for coming today.
+Lindverne: I really like being with you.
+{name}: I like being with you too, Lindverne.
+Lindverne: Really?
+{name}: Duh, of course.
+IdU: She shifts closer until our shoulders touch.
+Lindverne: Then... can I be selfish for a second?
+{name}: Go ahead.
+Lindverne: I want to kiss you.
+IdU: My heart jumps.
+{name}: Wait, what?
+Lindverne: It's now or never... It just feels like the right moment.
+Lindverne: Pleaseeeeeee
+{name}: Fine... Be selfish.
+Action: She leans in to kiss me... Soft and a little nervous at first, then deeper when I kiss her back.
+IdU: The movie keeps playing in the background.
+Lindverne: ...Thank you.
+{name}: N-no... Don't thank me, really.
+Lindverne: Do you have to be anywhere tonight or tomorrow?
+{name}: Not necessarily...
+Lindverne: Would you like a sleepover?
+{name}: Can I even say no?
+Lindverne: No~
+IdU: We finish the movie, cuddling together.
+
+// ----- Ending (the music keeps playing) -----
+@bg LindverneRoom.jpg
+@show Lindverne/lindvernebasic.png
+IdU: After the movie, I change into pajamas stolen from her older sister Eldreda, and we go to her room.
+IdU: We lie down on her bed, next to each other.
+Lindverne: Comfy enough?
+{name}: Mhm.
+IdU: I snuggle up a bit closer and close my eyes, while she gives me another soft kiss.
+@hide
+@bg black
+IdU: We both lie there quietly for a few minutes. Then, suddenly...
+Lindverne: Hey, still awake?
+{name}: Yeah?
+Lindverne: Just wanted to say...
+Lindverne: I love you.
+IdU: I freeze for a moment.
+{name}: I love you too...
+
+@ending lind
+@roll The End
+@goto credits
