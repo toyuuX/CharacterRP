@@ -27,7 +27,7 @@ Deadpool: Woah, woah, woah!
 Deadpool: Now, while I tell you how fucking miserable you are, you'll get spammed with random pictures. Sound good?
 // Random pictures: a new one pops up at a random spot every 10 seconds. Format: >Picture|Comment  (no picture = just a speech bubble)
 // Pictures go in Assets/Random/
-@slides 10
+@slides 7
 >Rm1.jpg|W ass? Mine's better!
 >Rm2.jpg|H-hey, those are mine!
 >Rm3.jpg|Have some Hitler!
